@@ -22,8 +22,8 @@ import telebot
 from telebot import types
 
 # === НАСТРОЙКИ ===
-BOT_TOKEN = "8488815302:AAHhzUl-lx5xke32q46POjhsOhCxaiGLewk"          # <-- токен кабинет-бота
-ADMIN_IDS = {660862362}                      # <-- твои Telegram ID (числа)
+BOT_TOKEN = "---"          # <-- токен кабинет-бота
+ADMIN_IDS = {---}                      # <-- твои Telegram ID (числа)
 
 # Путь к БД (по умолчанию рядом с файлом; можно задать через REF_DB_PATH)
 BASE_DIR = Path(__file__).resolve().parent
