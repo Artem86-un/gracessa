@@ -41,7 +41,7 @@ PRICES = {
     'd_8': 179,
 }
 
-bot = telebot.TeleBot('7117299629:AAGftYXAij5hCV0XQacG4NNJhTi_KK9G59Y')
+bot = telebot.TeleBot('---')
 SELECTING_ACTION = range(1)
 previous_actions = {}
 yookassa.Configuration.account_id = ACCOUNT_ID
